@@ -1,0 +1,19 @@
+[
+    {"text": "hello", "intent": "greeting"},
+    {"text": "hi", "intent": "greeting"},
+    {"text": "hey", "intent": "greeting"},
+    {"text": "good morning", "intent": "greeting"},
+    {"text": "bye", "intent": "goodbye"},
+    {"text": "goodbye", "intent": "goodbye"},
+    {"text": "see you later", "intent": "goodbye"},
+    {"text": "what is your name?", "intent": "bot_info"},
+    {"text": "who are you?", "intent": "bot_info"},
+    {"text": "what can you do?", "intent": "bot_info"},
+    {"text": "help me", "intent": "help"},
+    {"text": "I need help", "intent": "help"},
+    {"text": "can you help me?", "intent": "help"},
+    {"text": "how are you?", "intent": "smalltalk"},
+    {"text": "how is it going?", "intent": "smalltalk"},
+    {"text": "thank you", "intent": "thanks"},
+    {"text": "thanks", "intent": "thanks"}
+]
